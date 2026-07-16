@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tank Problem</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div></div>
+            <h1>Water Tank Problem</h1>
+            <button id="themeBtn">Dark Mode</button>
+        </div>
+
+        <p>
+            Enter block heights separated by commas.
+        </p>
+
+        <input id="inputArray" type="text" placeholder="Enter Block heights separated by commas"
+            value="0,4,0,0,0,6,0,6,4,0">
+
+        <button id="calculateBtn">
+            Calculate Water
+        </button>
+
+        <div class="result">
+            Water Stored :
+            <span id="waterResult">0</span>
+            Units
+        </div>
+        <div class="svg-wrapper">
+            <div id="svgContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
